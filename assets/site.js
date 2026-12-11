@@ -149,3 +149,26 @@ if (filterBar) {
     });
   }));
 }
+
+// ---- News: show the latest five, with a button for the rest (all visible without JavaScript). ----
+const newsList = document.querySelector('.news-list');
+const newsMore = document.querySelector('.news-more');
+if (newsList && newsMore) {
+  const items = [...newsList.children];
+  const shown = 5;
+  if (items.length > shown) {
+    items.forEach((item, i) => {
+      item.classList.toggle('is-extra', i >= shown);
+      item.classList.toggle('is-last-shown', i === shown - 1);
+    });
+    newsList.classList.add('is-collapsed');
+    newsMore.hidden = false;
+    newsMore.textContent = `Show all ${items.length} updates`;
+    newsMore.addEventListener('click', () => {
+      const collapsed = newsList.classList.toggle('is-collapsed');
+      newsMore.setAttribute('aria-expanded', String(!collapsed));
+      newsMore.textContent = collapsed ? `Show all ${items.length} updates` : 'Show fewer updates';
+      if (collapsed) newsList.closest('section').scrollIntoView({ block: 'start' });
+    });
+  }
+}

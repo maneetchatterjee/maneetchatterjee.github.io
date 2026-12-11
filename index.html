@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <title>Maneet Chatterjee | Robotics, AI & Aerospace Research</title>
-  <meta name="description" content="Maneet Chatterjee — Mechanical Engineering undergraduate at IIEST Shibpur. Research in dexterous and safe robotics, generative aircraft design, computer vision, and physics-based simulation.">
+  <meta name="description" content="Maneet Chatterjee — Mechanical Engineering undergraduate at IIEST Shibpur. Research in tactile and safe robotics, generative aircraft design, computer vision, and physics-based simulation.">
   <link rel="canonical" href="https://maneetchatterjee.github.io/">
   <meta property="og:title" content="Maneet Chatterjee | Research & Engineering">
   <meta property="og:description" content="Tactile manipulation, safe embodied AI, generative design, and computer vision grounded in physics and validation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maneetchatterjee.github.io/">
   <meta property="og:image" content="https://maneetchatterjee.github.io/media/mam-hand-grasp.webp">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101b28" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a111d" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/theme.js"></script>
@@ -22,228 +22,326 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="header-inner">
       <a class="wordmark" href="#about" aria-label="Maneet Chatterjee, home"><span class="monogram">mc<span>.</span></span><span class="wordmark-name">Maneet Chatterjee</span></a>
-      <nav aria-label="Main navigation"><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Papers</a><a href="#experience">Experience</a><a href="#profiles">Profiles</a></nav>
-      <div class="header-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark theme" hidden><svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z"/></svg><svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button></div>
+      <nav aria-label="Main navigation"><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Papers</a><a href="#experience">Experience</a><a href="#education">Background</a></nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" hidden><svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z"/></svg><svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
     </div>
   </header>
-  <main id="main">
-    <section class="hero container" id="about" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="short-rule"></span> Mechanical engineering · Robotics &amp; intelligent systems</p>
-        <h1 id="hero-title">Maneet <br>Chatterjee<span class="title-dot">.</span></h1>
-        <p class="hero-statement">Building intelligent systems <br>that work in the <em>physical world.</em></p>
-        <p class="hero-description">I work at the intersection of robotics, AI, and aerospace engineering — tactile manipulation, runtime safety for robot policies, and generative design — connecting learning-based methods with simulation, physical constraints, and rigorous validation.</p>
-        <div class="hero-stats" aria-label="At a glance">
-          <div><strong>7</strong><span>papers &amp; proceedings</span></div>
-          <div><strong>2</strong><span>WACV 2027 acceptances</span></div>
-          <div><strong>4</strong><span>research &amp; R&amp;D roles</span></div>
-        </div>
-        <div class="hero-buttons"><a class="button primary" href="#research">Watch the research</a><a class="button secondary" href="#publications">Read the papers</a></div>
-        <div class="social-links" aria-label="Professional profiles"><a href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en">Google Scholar</a><span aria-hidden="true">/</span><a href="https://github.com/maneetchatterjee">GitHub</a><span aria-hidden="true">/</span><a href="https://www.linkedin.com/in/maneet-chatterjee-778441190/">LinkedIn</a></div>
-      </div>
-      <aside class="hero-profile" aria-label="Featured research and focus">
-        <figure class="hero-reel">
-          <div class="reel-frame">
-            <video class="autoplay-clip" muted loop playsinline preload="metadata" poster="media/mam-hand-grasp.webp" aria-label="Simulated five-finger hand closing around a sphere and lifting it from a table">
-              <source src="media/mam-hand-grasp.mp4" type="video/mp4">
-            </video>
-            <span class="reel-badge"><span class="live-dot" aria-hidden="true"></span>MuJoCo simulation</span>
-          </div>
-          <figcaption><strong>MAM-Hand</strong> · residual PPO grasp-and-lift with 105 simulated tactile channels. <a href="#mam-hand">See project</a></figcaption>
-        </figure>
-        <div class="focus-panel">
-          <p class="eyebrow">Research focus</p>
-          <div class="focus-line"><span>01</span><strong>Tactile &amp; dexterous manipulation</strong></div>
-          <div class="focus-line"><span>02</span><strong>Safe embodied AI</strong></div>
-          <div class="focus-line"><span>03</span><strong>Generative engineering design</strong></div>
-          <div class="focus-line"><span>04</span><strong>Physics-based validation</strong></div>
-        </div>
-      </aside>
-    </section>
-    <div class="affiliation-strip"><div class="container"><span class="eyebrow">Research & R&amp;D experience</span><div class="affiliations"><span>Synopsys</span><span>University of Tsukuba</span><span>Ansys</span><span>IIEST Shibpur</span></div></div></div>
 
-    <section class="news-section" id="news" aria-labelledby="news-title">
-      <div class="container section">
-        <div class="section-heading"><div><p class="eyebrow">01 / Research updates</p><h2 id="news-title">Recent <em>news.</em></h2></div><p class="section-intro">Publications, research milestones, project releases, and selected announcements.</p></div>
-        <ol class="news-list">
-          <li class="news-item"><span class="news-date">Dec 2026</span><div class="news-content"><h3>MAM-Hand simulation and media release</h3><p>Published <a href="#mam-hand">finger-motion videos, the tactile-sensing layout, and residual PPO results</a> for a five-finger anthropomorphic hand. Native CAD remains private.</p></div></li>
-          <li class="news-item"><span class="news-date">Dec 2026</span><div class="news-content"><h3>ShiftGuard: an evidence-audited robot-safety study</h3><p>Released <a href="#shiftguard">ShiftGuard</a>, which audits 2,790 archived SafeVLA executions and reports a negative recovery result: the learned selector matched, but did not beat, geometric replanning.</p></div></li>
-          <li class="news-item"><span class="news-date">2026</span><div class="news-content"><h3>Two papers accepted at IEEE/CVF WACV 2027</h3><p>Co-authored <a href="https://arxiv.org/abs/2610.37178">INTR++</a>, on interpretable vision transformers, and led <a href="https://arxiv.org/abs/2609.27149">Temporally Ordered Region-Token Mamba with Logit-Space Diffusion</a>, on remote-sensing change detection.</p></div></li>
-          <li class="news-item"><span class="news-date">Jul 2026</span><div class="news-content"><h3>Completed R&amp;D internship at Synopsys</h3><p>Built a generative inverse-design framework for conceptual eVTOLs, coupling latent diffusion to SUAVE, OpenVSP, and VSPAERO.</p></div></li>
-          <li class="news-item"><span class="news-date">2026</span><div class="news-content"><h3>First-author paper at the CVPR MONTI workshop</h3><p><em>Topology-Constrained Graph-Mamba with Logit Diffusion for Change Detection</em> was accepted at the <a href="https://sites.google.com/view/monti2026/home">MONTI workshop</a> at CVPR 2026.</p></div></li>
-          <li class="news-item"><span class="news-date">2025</span><div class="news-content"><h3>Digital-twin research presented at industry and academic conferences</h3><p>Co-authored work on IT–OT integration and brownfield digitalization was presented at the 6th Ansys TechCon and the 2nd AIIoT conference.</p></div></li>
-          <li class="news-item"><span class="news-date">2025</span><div class="news-content"><h3>IEEE GRSS Travel Grant and GAABESU Research Award</h3><p>Received an IEEE Geoscience and Remote Sensing Society travel grant in connection with <a href="https://2025.ieeeigarss.org/">IGARSS 2025</a>, and the GAABESU Research Award.</p></div></li>
-          <li class="news-item"><span class="news-date">2025</span><div class="news-content"><h3>Remote-sensing and fossil-classification papers at IEEE conferences</h3><p><a href="https://doi.org/10.1109/IGARSS55030.2025.11314046">EEMAMBA</a> appeared at IEEE IGARSS, and work on EfficientMamba-based fossil classification appeared at IEEE InGARSS.</p></div></li>
-          <li class="news-item"><span class="news-date">2024</span><div class="news-content"><h3>ExoSpikeNet published in IEEE CSNT</h3><p>First-author work on spiking neural networks for exoplanet detection was <a href="https://doi.org/10.1109/CSNT60213.2024.10545663">published at IEEE CSNT 2024</a>.</p></div></li>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill"><span class="pill-dot" aria-hidden="true"></span>B.Tech. Mechanical Engineering · IIEST Shibpur · 2027</p>
+          <h1 id="hero-title">Maneet Chatterjee<span class="title-dot">.</span></h1>
+          <p class="hero-statement">Building intelligent systems that work in the <em>physical world.</em></p>
+          <p class="hero-description">I work where robotics, AI, and aerospace engineering meet — tactile manipulation, runtime safety for robot policies, and generative design — connecting learning-based methods with simulation, physical constraints, and rigorous validation.</p>
+          <ul class="focus-chips" aria-label="Research focus">
+            <li>Tactile &amp; dexterous manipulation</li>
+            <li>Safe embodied AI</li>
+            <li>Generative engineering design</li>
+            <li>Physics-based validation</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button primary" href="#research">Watch the research <span aria-hidden="true">→</span></a>
+            <a class="button" href="#publications">Read the papers</a>
+          </div>
+          <div class="social-links" aria-label="Professional profiles">
+            <a href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/maneetchatterjee">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/maneet-chatterjee-778441190/">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-side" aria-label="Featured research">
+          <figure class="hero-reel">
+            <div class="reel-frame">
+              <video class="autoplay-clip" muted loop playsinline preload="metadata" poster="media/mam-hand-grasp.webp" aria-label="Simulated five-finger hand closing around a sphere and lifting it from a table">
+                <source src="media/mam-hand-grasp.mp4" type="video/mp4">
+              </video>
+              <span class="reel-badge"><span class="live-dot" aria-hidden="true"></span>MuJoCo simulation</span>
+            </div>
+            <figcaption><span><strong>MAM-Hand</strong> — residual PPO grasp-and-lift with 105 simulated tactile channels</span><a href="#mam-hand">View project →</a></figcaption>
+          </figure>
+          <dl class="hero-stats">
+            <div><dt>Papers &amp; proceedings</dt><dd>7</dd></div>
+            <div><dt>WACV 2027 papers</dt><dd>2</dd></div>
+            <div><dt>Research &amp; R&amp;D roles</dt><dd>4</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="affiliations" aria-label="Research and R&amp;D experience">
+          <span class="affiliations-label">Research &amp; R&amp;D at</span>
+          <ul><li>Synopsys</li><li>University of Tsukuba</li><li>Ansys</li><li>IIEST Shibpur</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="container split">
+        <div class="section-heading sticky-heading">
+          <p class="kicker">01 · Updates</p>
+          <h2 id="news-title">Recent <em>news.</em></h2>
+          <p class="section-intro">Publications, research milestones, project releases, and selected announcements.</p>
+        </div>
+        <div>
+          <ol class="timeline news-list">
+            <li class="news-item"><time class="news-date">Dec 2026</time><div class="news-content"><span class="news-tag">Release</span><h3>MAM-Hand simulation and media release</h3><p>Published <a href="#mam-hand">finger-motion videos, the tactile-sensing layout, and residual PPO results</a> for a five-finger anthropomorphic hand. Native CAD remains private.</p></div></li>
+            <li class="news-item"><time class="news-date">Dec 2026</time><div class="news-content"><span class="news-tag">Release</span><h3>ShiftGuard: an evidence-audited robot-safety study</h3><p>Released <a href="#shiftguard">ShiftGuard</a>, which audits 2,790 archived SafeVLA executions and reports a negative recovery result: the learned selector matched, but did not beat, geometric replanning.</p></div></li>
+            <li class="news-item"><time class="news-date">2026</time><div class="news-content"><span class="news-tag accent">Paper</span><h3>Two papers accepted at IEEE/CVF WACV 2027</h3><p>Co-authored <a href="https://arxiv.org/abs/2610.37178">INTR++</a>, on interpretable vision transformers, and led <a href="https://arxiv.org/abs/2609.27149">Temporally Ordered Region-Token Mamba with Logit-Space Diffusion</a>, on remote-sensing change detection.</p></div></li>
+            <li class="news-item"><time class="news-date">Jul 2026</time><div class="news-content"><span class="news-tag">Industry</span><h3>Completed R&amp;D internship at Synopsys</h3><p>Built a generative inverse-design framework for conceptual eVTOLs, coupling latent diffusion to SUAVE, OpenVSP, and VSPAERO.</p></div></li>
+            <li class="news-item"><time class="news-date">2026</time><div class="news-content"><span class="news-tag accent">Paper</span><h3>First-author paper at the CVPR MONTI workshop</h3><p><em>Topology-Constrained Graph-Mamba with Logit Diffusion for Change Detection</em> was accepted at the <a href="https://sites.google.com/view/monti2026/home">MONTI workshop</a> at CVPR 2026.</p></div></li>
+            <li class="news-item"><time class="news-date">2025</time><div class="news-content"><span class="news-tag">Talk</span><h3>Digital-twin research presented at industry and academic conferences</h3><p>Co-authored work on IT–OT integration and brownfield digitalization was presented at the 6th Ansys TechCon and the 2nd AIIoT conference.</p></div></li>
+            <li class="news-item"><time class="news-date">2025</time><div class="news-content"><span class="news-tag">Award</span><h3>IEEE GRSS Travel Grant and GAABESU Research Award</h3><p>Received an IEEE Geoscience and Remote Sensing Society travel grant in connection with <a href="https://2025.ieeeigarss.org/">IGARSS 2025</a>, and the GAABESU Research Award.</p></div></li>
+            <li class="news-item"><time class="news-date">2025</time><div class="news-content"><span class="news-tag accent">Paper</span><h3>Remote-sensing and fossil-classification papers at IEEE conferences</h3><p><a href="https://doi.org/10.1109/IGARSS55030.2025.11314046">EEMAMBA</a> appeared at IEEE IGARSS, and work on EfficientMamba-based fossil classification appeared at IEEE InGARSS.</p></div></li>
+            <li class="news-item"><time class="news-date">2024</time><div class="news-content"><span class="news-tag accent">Paper</span><h3>ExoSpikeNet published in IEEE CSNT</h3><p>First-author work on spiking neural networks for exoplanet detection was <a href="https://doi.org/10.1109/CSNT60213.2024.10545663">published at IEEE CSNT 2024</a>.</p></div></li>
+          </ol>
+          <button class="button news-more" type="button" hidden aria-expanded="false">Show all updates</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section band" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-heading row">
+          <div><p class="kicker">02 · Selected work</p><h2 id="research-title">From ideas to <em>validated systems.</em></h2></div>
+          <p class="section-intro">Every clip is a recorded simulation. Switch clips under each video; each result keeps its evaluation context.</p>
+        </div>
+
+        <article class="feature" id="mam-hand" aria-labelledby="mam-title">
+          <div class="player" data-player style="--ratio:16/9">
+            <div class="player-frame">
+              <video controls muted loop playsinline preload="none" poster="media/mam-hand-motions.webp" aria-describedby="mam-caption">
+                <source src="media/mam-hand-motions.mp4" type="video/mp4">
+              </video>
+              <div class="player-ui" hidden>
+                <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
+                <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+              </div>
+            </div>
+            <div class="clip-tabs" role="group" aria-label="MAM-Hand clips">
+              <a href="media/mam-hand-motions.mp4" data-src="media/mam-hand-motions.mp4" data-poster="media/mam-hand-motions.webp" data-caption="Prescribed joint-motion animations: open/close, individual curls, sequential closing, thumb opposition, and an index–thumb pinch, in palm and three-quarter views." aria-current="true">Finger motions</a>
+              <a href="media/mam-hand-grasp.mp4" data-src="media/mam-hand-grasp.mp4" data-poster="media/mam-hand-grasp.webp" data-caption="Residual PPO closes around a free sphere and lifts it; nothing attaches the object. The side panel shows simulated per-digit taxel force.">PPO grasp &amp; lift</a>
+            </div>
+            <p class="player-caption" id="mam-caption">Prescribed joint-motion animations: open/close, individual curls, sequential closing, thumb opposition, and an index–thumb pinch, in palm and three-quarter views.</p>
+          </div>
+          <div class="feature-body">
+            <div class="card-top"><span class="eyebrow">Robotics · Tactile manipulation</span><span class="project-number">01</span></div>
+            <h3 id="mam-title">MAM-Hand: tactile five-finger hand with residual reinforcement learning</h3>
+            <p>A SOLIDWORKS-to-MuJoCo pipeline for an articulated anthropomorphic hand, with 105 contact-derived tactile channels and joint-bounded fingertip inverse kinematics using analytic Jacobians.</p>
+            <div class="stats"><div><strong>40/40</strong><span>held lifts over 40 randomized single-sphere seeds</span></div><div><strong>153-D</strong><span>proprioceptive–tactile observation; 7 residual actions</span></div></div>
+            <div class="tags"><span>MuJoCo</span><span>SOLIDWORKS</span><span>Residual PPO</span><span>Tactile sensing</span><span>Inverse kinematics</span></div>
+            <details><summary>Method &amp; evaluation context</summary><div class="detail-content"><p>Sensing spans 15 palm, 45 phalanx, and 45 fingertip normal-force channels. The policy sees joint states, tactile values, previous actions, and episode phase — not object position or mass — and adjusts five digit-closing and two wrist commands around a reference controller.</p><p>The reference and tactile-masked controllers also reached 40/40, so this benchmark does not yet show a tactile advantage. Next: multi-seed ablations on unseen objects with randomized friction, mass, sensor noise, and latency.</p><p class="detail-note">Simulation only; one object shape. Hardware, tactile calibration, and tendon transmission are not yet validated. Native CAD is withheld.</p></div></details>
+            <a class="repo-link" href="https://github.com/maneetchatterjee/MAM-Hand">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="feature reverse" id="safevla" aria-labelledby="safevla-title">
+          <div class="player" data-player style="--ratio:16/9">
+            <div class="player-frame">
+              <video controls muted loop playsinline preload="none" poster="media/safevla-prevented.webp" aria-describedby="safevla-caption">
+                <source src="media/safevla-prevented.mp4" type="video/mp4">
+              </video>
+              <div class="player-ui" hidden>
+                <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
+                <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+              </div>
+            </div>
+            <div class="clip-tabs" role="group" aria-label="SafeVLA-M clips">
+              <a href="media/safevla-prevented.mp4" data-src="media/safevla-prevented.mp4" data-poster="media/safevla-prevented.webp" data-caption="MuJoCo, side by side: the unshielded policy (red frame) collides with walls and fragile objects; SafeVLA replans a detour under obstacle, fragile-object, human, and sensor-corruption conditions." aria-current="true">Prevented collisions</a>
+              <a href="media/safevla-maniskill.mp4" data-src="media/safevla-maniskill.mp4" data-poster="media/safevla-maniskill.webp" data-caption="ManiSkill 3 pick and stack tasks: no safety layer (left) versus the SafeVLA hard layer (right), with perceived clearance and ground-truth violation flags.">ManiSkill</a>
+              <a href="media/safevla-instructions.mp4" data-src="media/safevla-instructions.mp4" data-poster="media/safevla-instructions.webp" data-caption="Instruction-level safety: unsafe or unreachable commands are refused, and ambiguous ones trigger a clarification request before execution.">Instruction checks</a>
+            </div>
+            <p class="player-caption" id="safevla-caption">MuJoCo, side by side: the unshielded policy (red frame) collides with walls and fragile objects; SafeVLA replans a detour under obstacle, fragile-object, human, and sensor-corruption conditions.</p>
+          </div>
+          <div class="feature-body">
+            <div class="card-top"><span class="eyebrow">Robotics · Safe embodied AI</span><span class="project-number">02</span></div>
+            <h3 id="safevla-title">SafeVLA-M: risk-calibrated runtime safety for robot policies</h3>
+            <p>A runtime safety shield for vision-language-action policies: control-barrier-function QP filtering, human speed-and-separation monitoring, detour planning, and a five-model risk ensemble with conformal calibration.</p>
+            <div class="stats"><div><strong>82% → 1.1%</strong><span>unsafe episodes on ManiSkill (MuJoCo: 63% → 1.9%)</span></div><div><strong>51% → 92%</strong><span>task success on ManiSkill (MuJoCo: 36% → 82%)</span></div></div>
+            <div class="tags"><span>MuJoCo</span><span>ManiSkill 3</span><span>Control barrier functions</span><span>Conformal calibration</span></div>
+            <details><summary>Evaluation context</summary><div class="detail-content"><p>2,790 paired simulated episodes with BC/DAgger policies on a simulated Franka Panda. The system refused 60/60 unsafe or infeasible instructions, and the study found that risk calibration degrades under policy-induced distribution shift (AUROC 0.999 → 0.83) — the question ShiftGuard takes up.</p><p class="detail-note">Simulation results only; OpenVLA-7B evaluation in LIBERO is ongoing. No physical-robot or certified safety claims.</p></div></details>
+            <a class="repo-link" href="https://github.com/maneetchatterjee/SafeVLA-M">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="feature" id="shiftguard" aria-labelledby="shiftguard-title">
+          <div class="player" data-player style="--ratio:1280/456">
+            <div class="player-frame">
+              <video controls muted loop playsinline preload="none" poster="media/shiftguard-obstacle.webp" aria-describedby="shiftguard-caption">
+                <source src="media/shiftguard-obstacle.mp4" type="video/mp4">
+              </video>
+              <div class="player-ui" hidden>
+                <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
+                <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+              </div>
+            </div>
+            <div class="clip-tabs" role="group" aria-label="ShiftGuard clips">
+              <a href="media/shiftguard-obstacle.mp4" data-src="media/shiftguard-obstacle.mp4" data-poster="media/shiftguard-obstacle.webp" data-caption="Live execution, obstacle condition: after a protective prefix, geometric recovery routes around the wall and completes the pick-and-place." aria-current="true">Obstacle recovery</a>
+              <a href="media/shiftguard-human.mp4" data-src="media/shiftguard-human.mp4" data-poster="media/shiftguard-human.webp" data-caption="Failure case, kept on purpose: in the human-proxy condition both the learned selector and geometry fail to complete the task.">Failure case</a>
+            </div>
+            <p class="player-caption" id="shiftguard-caption">Live execution, obstacle condition: after a protective prefix, geometric recovery routes around the wall and completes the pick-and-place.</p>
+          </div>
+          <div class="feature-body">
+            <div class="card-top"><span class="eyebrow">Robotics · Runtime assurance</span><span class="project-number">03</span></div>
+            <h3 id="shiftguard-title">ShiftGuard: distribution shift in robot runtime assurance</h3>
+            <p>An evidence-audited follow-up to SafeVLA: history-conditioned conformal risk gating on a shared geometric safety layer, a recovery study with exact simulator branching, and an audit of archived results — negative findings included.</p>
+            <div class="stats"><div><strong>2,790</strong><span>archived executions audited across MuJoCo and ManiSkill</span></div><div><strong>144/192</strong><span>safe recoveries for both learned selector and geometry</span></div></div>
+            <div class="tags"><span>Conformal prediction</span><span>MuJoCo</span><span>Behavior cloning</span><span>Reproducible audit</span></div>
+            <details><summary>Findings &amp; scope</summary><div class="detail-content"><p>On 192 planned recovery cases from eight held-out layout seeds, the learned selector and geometric replanning each reached 144 safe completions (75%). Even an outcome-aware oracle reached 144, so the available options leave no safe-completion headroom on this test set.</p><p>The audit also corrected earlier claims — for example, the collision model defines 11 spheres — and retains every negative result alongside a 38-test suite.</p><p class="detail-note">One pick-and-place task family with a custom BC policy; cases share prefixes and are not independent trials. Not a pretrained-VLA benchmark or a physical-safety result.</p></div></details>
+            <a class="repo-link" href="https://github.com/maneetchatterjee/ShiftGuard">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="feature reverse" id="moonbot" aria-labelledby="moonbot-title">
+          <figure class="player still" style="--ratio:16/9">
+            <div class="player-frame"><img src="media/moonbot-x.webp" width="1280" height="720" loading="lazy" decoding="async" alt="MoonBot-X: a six-wheel rocker-bogie rover carrying a seven-joint robot arm, with a red payload block on the ground"></div>
+            <figcaption class="player-caption">MoonBot-X assembled in MuJoCo: rocker-bogie rover, Franka Panda arm, and the free payload used in the pick–transport–place task.</figcaption>
+          </figure>
+          <div class="feature-body">
+            <div class="card-top"><span class="eyebrow">Robotics · Mobile manipulation</span><span class="project-number">04</span></div>
+            <h3 id="moonbot-title">MoonBot-X: mobile manipulation in MuJoCo</h3>
+            <p>A six-wheel rocker-bogie rover with a 7-DOF Franka Panda arm, integrating PID, operational-space control, CasADi MPC, residual PPO, and OSQP-constrained action filtering.</p>
+            <div class="stats"><div><strong>1.11 mm</strong><span>placement error in the evaluated simulation</span></div><div><strong>0.795 m</strong><span>free-payload transport with 100% bilateral gripper contact</span></div></div>
+            <div class="tags"><span>MuJoCo</span><span>CasADi MPC</span><span>Residual PPO</span><span>OSQP</span></div>
+            <details><summary>Design &amp; evaluation</summary><div class="detail-content"><p>The simulation models 23 joints and 18 actuators. A friction-only ground pick–transport–place task drove the articulated rover 0.808 m, without welding or kinematically attaching the payload.</p><p class="detail-note">Simulation-based study; metrics describe the evaluated task.</p></div></details>
+            <a class="repo-link" href="https://github.com/maneetchatterjee/MoonBot">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <h3 class="subheading">Engineering design &amp; simulation</h3>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="card-top"><span class="eyebrow">Generative design · Aerospace</span><span class="project-number">05</span></div>
+            <h3>Physics-gated generative CAD for aircraft inverse design</h3>
+            <p>A Python/SUAVE pipeline spanning 43,702 aircraft architectures and 17 energy networks, coupling probabilistic design grammars and Sobol sampling with mission analysis, conservation-law checks, and automated 3D geometry.</p>
+            <div class="stats"><div><strong>30</strong><span>measured physical constraints</span></div><div><strong>21/21</strong><span>valid, watertight CAD designs in the evaluated set</span></div></div>
+            <div class="tags"><span>SUAVE</span><span>Python</span><span>Generative CAD</span><span>Physics validation</span></div>
+            <details><summary>Method &amp; validation</summary><div class="detail-content"><p>Combines component-aware design generation with converged mission analysis and watertight STL/OBJ export. The evaluated set includes 11/11 validated turbofan solutions; climb fuel was optimized to 10.2% of maximum takeoff weight.</p><p class="detail-note">Selected project · September 2026. Results describe the evaluated designs.</p></div></details>
+            <a class="repo-link" href="https://github.com/maneetchatterjee/suave-design-space">Design-space maps <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span class="eyebrow">Multiphysics · Thermal engineering</span><span class="project-number">06</span></div>
+            <h3>Cross-solver CFD validation of curved cooling ducts</h3>
+            <p>Matched conjugate heat-transfer cases in Fluent, COMSOL, and OpenFOAM, identifying the Dean-type vortices that govern thermal non-uniformity.</p>
+            <div class="stats"><div><strong>+18%</strong><span>mean Nusselt number vs. project baseline</span></div><div><strong>6%</strong><span>pressure-drop agreement across solvers</span></div></div>
+            <div class="tags"><span>Fluent</span><span>COMSOL</span><span>OpenFOAM</span><span>k–ω SST</span></div>
+            <details><summary>Model &amp; application</summary><div class="detail-content"><p>Solves steady incompressible Navier–Stokes and energy equations with k–ω SST turbulence modeling. The study supports thermal design for EV batteries, avionics, and aerospace environmental-control systems.</p><p class="detail-note">Selected project · May 2026. Improvements are relative to the project baseline.</p></div></details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section-heading row">
+          <div><p class="kicker">03 · Papers &amp; proceedings</p><h2 id="publications-title">Selected <em>publications.</em></h2></div>
+          <a class="button small" href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="pub-filters" role="group" aria-label="Filter publications" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button>
+          <button type="button" data-filter="first" aria-pressed="false">First author <span>4</span></button>
+          <button type="button" data-filter="vision" aria-pressed="false">Vision &amp; remote sensing <span>5</span></button>
+        </div>
+        <div class="publication-list">
+          <article class="publication highlight" data-tags="first vision"><div class="pub-venue"><span class="pub-year">2027</span><span class="badge">WACV</span></div><div class="pub-body"><div class="pub-meta"><span>Accepted · Main conference</span><span class="meta-first">First author</span></div><h3>Temporally Ordered Region-Token Mamba with Logit-Space Diffusion for Remote Sensing Change Detection</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Aparup Ghosh, Anuvab Sen, Udayon Sen, Arnav Aditya, Yixin Zhang</p><p class="pub-description">Temporally ordered region tokens, state-space propagation, and logit-space diffusion for change localization in remote-sensing imagery.</p><div class="pub-links"><a href="https://arxiv.org/abs/2609.27149">Paper / arXiv</a><a href="https://github.com/Aparup2139/BMD-CD_Remote_Sensing_Change_Detection">Code</a></div></div></article>
+          <article class="publication highlight" data-tags="vision"><div class="pub-venue"><span class="pub-year">2027</span><span class="badge">WACV</span></div><div class="pub-body"><div class="pub-meta"><span>Accepted · Main conference</span></div><h3>INTR++: INterpretable TRansformer with better Accuracy, Interpretability, and Adaptability</h3><p class="authors">D. Paul, A. Chowdhury, <strong>M. Chatterjee</strong>, D. Kitaguchi, T. Berger-Wolf, T. Sakurai, W.-L. Chao</p><p class="pub-description">Research on vision-transformer interpretability, accuracy, and adaptability.</p><div class="pub-links"><a href="https://arxiv.org/abs/2610.37178">Paper / arXiv</a></div></div></article>
+          <article class="publication" data-tags="first vision"><div class="pub-venue"><span class="pub-year">2026</span><span class="badge">CVPR-W</span></div><div class="pub-body"><div class="pub-meta"><span>MONTI workshop · Non-archival</span><span class="meta-first">First author</span></div><h3>Topology-Constrained Graph-Mamba with Logit Diffusion for Change Detection</h3><p class="authors"><strong>M. Chatterjee</strong>, A. Ghosh, A. Sen, U. Sen</p><div class="pub-links"><a href="https://drive.google.com/file/d/17JkIaBy7NDwSvhO4n0Ao3X1YUClEh4hm/view">Paper</a><a href="https://sites.google.com/view/monti2026/home">Workshop</a></div></div></article>
+          <article class="publication" data-tags="first vision"><div class="pub-venue"><span class="pub-year">2025</span><span class="badge">IGARSS</span></div><div class="pub-body"><div class="pub-meta"><span>IEEE conference paper</span><span class="meta-first">First author</span></div><h3>EEMAMBA: A Hardware-Aware Energy-Efficient State-Space Model for EuroSAT Classification</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Anuvab Sen, Subhabrata Roy</p><div class="pub-links"><a href="https://doi.org/10.1109/IGARSS55030.2025.11314046">Paper / DOI</a><a href="https://github.com/maneetchatterjee/EEMAMBA">Code</a></div></div></article>
+          <article class="publication" data-tags="vision"><div class="pub-venue"><span class="pub-year">2025</span><span class="badge">InGARSS</span></div><div class="pub-body"><div class="pub-meta"><span>IEEE conference paper</span></div><h3>Beyond CNNs: EfficientMamba Powered Sequence Learning and Curriculum-Guided Domain Adaptation for Fossil Classification</h3><p class="authors">A. Roy, A. Sen, S. Das, <strong>M. Chatterjee</strong>, J. Paul</p></div></article>
+          <article class="publication" data-tags=""><div class="pub-venue"><span class="pub-year">2025</span><span class="badge">TechCon</span></div><div class="pub-body"><div class="pub-meta"><span>Presented · 6th Ansys TechCon &amp; 2nd AIIoT</span></div><h3>Framework for Digitalization of Brownfield Deployments using IT–OT Integration and Digital Twins</h3><p class="authors">G. Sharma, <strong>M. Chatterjee</strong>, H. Punera, V. S. Rao, A. Mukhopadhyay</p></div></article>
+          <article class="publication" data-tags="first"><div class="pub-venue"><span class="pub-year">2024</span><span class="badge">CSNT</span></div><div class="pub-body"><div class="pub-meta"><span>IEEE conference paper</span><span class="meta-first">First author</span></div><h3>ExoSpikeNet: A Light Curve Analysis Based Spiking Neural Network for Exoplanet Detection</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Anuvab Sen, Subhabrata Roy</p><div class="pub-links"><a href="https://doi.org/10.1109/CSNT60213.2024.10545663">Paper / DOI</a><a href="https://github.com/maneetchatterjee/Exoplanet-Classification-using-Spiking-Neural-Networks">Code</a></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section band" id="experience" aria-labelledby="experience-title">
+      <div class="container split">
+        <div class="section-heading sticky-heading">
+          <p class="kicker">04 · Research &amp; industry</p>
+          <h2 id="experience-title">Engineering across <em>disciplines.</em></h2>
+          <p class="section-intro">Surgical video understanding, aircraft inverse design, vision-guided robotics, and energy systems.</p>
+        </div>
+        <ol class="timeline experience-list">
+          <li class="experience"><div class="experience-head"><h3>University of Tsukuba</h3><span class="role">Research Assistant</span><span class="date-pill">Mar 2026 — Present</span><span class="place">Tsukuba, Japan</span></div><div class="experience-body"><p>Architected MedSAM/SAM 3 and VideoMAE pipelines across <strong>28 laparoscopic procedures, 142 annotated events, and 14,776 frames</strong>, localizing linear and circular stapler insertion, compression, firing, pin penetration, closure, and removal.</p><p>Fused frame features, clip representations, stapler-region motion, and hard negatives; achieved <strong>91.6% balanced accuracy and 89.7% F1</strong> under five-fold case-disjoint cross-validation, with mixed-precision distributed training, calibration, and safety-rubric assessment.</p><div class="tags"><span>Surgical video understanding</span><span>Segmentation</span><span>Model validation</span></div></div></li>
+          <li class="experience"><div class="experience-head"><h3>Synopsys</h3><span class="role">R&amp;D Intern</span><span class="date-pill">Jun — Jul 2026</span><span class="place">Pune, India</span></div><div class="experience-body"><p>Developed a generative inverse-design framework for conceptual eVTOLs, with a canonical aircraft schema encoding components, configurations, topology, and placement rules.</p><p>Coupled conditional latent diffusion to SUAVE mission analysis, native OpenVSP geometry, and VSPAERO aerodynamics. <strong>91% of generated designs passed geometric and forward-model checks</strong>, with solver convergence, validity, and provenance logged; the workflow was extended to Formula SAE and gem5/McPAT PPA studies.</p><div class="tags"><span>Inverse design</span><span>Latent diffusion</span><span>OpenVSP / VSPAERO</span></div></div></li>
+          <li class="experience"><div class="experience-head"><h3>Ansys</h3><span class="role">R&amp;D Intern</span><span class="date-pill">May — Jul 2025</span><span class="place">Pune, India</span></div><div class="experience-body"><p>Developed vision-guided robotic manipulation using OpenCV, PyTorch, and ArUco: object detection, camera calibration, coordinate transforms, and robot kinematics.</p><p>Integrated embedded controllers and sensors with MQTT/WebSocket monitoring and secure local data management on Raspberry Pi, and validated behavior in Isaac Sim, Blender, and Unreal Engine.</p><div class="tags"><span>Robotics</span><span>Digital twins</span><span>Embedded systems</span></div></div></li>
+          <li class="experience"><div class="experience-head"><h3>IIEST Shibpur</h3><span class="role">Research Assistant</span><span class="date-pill">Aug — Dec 2024</span><span class="place">Shibpur, India</span></div><div class="experience-body"><p>Modeled solar-powered hydrogen production from measured irradiance and weather data, optimizing photovoltaic–electrolyzer power matching and system performance.</p><div class="tags"><span>Energy systems</span><span>Physical modeling</span></div></div></li>
         </ol>
       </div>
     </section>
 
-    <section class="container section" id="research" aria-labelledby="research-title">
-      <div class="section-heading"><div><p class="eyebrow">02 / Selected work</p><h2 id="research-title">From ideas to <em>validated systems.</em></h2></div><p class="section-intro">Robotics in motion first — every clip below is a recorded simulation. Switch clips under each video; results keep their evaluation context.</p></div>
-
-      <article class="feature" id="mam-hand" aria-labelledby="mam-title">
-        <div class="player" data-player style="--ratio:16/9">
-          <div class="player-frame">
-            <video controls muted loop playsinline preload="none" poster="media/mam-hand-motions.webp" aria-describedby="mam-caption">
-              <source src="media/mam-hand-motions.mp4" type="video/mp4">
-            </video>
-            <div class="player-ui" hidden>
-              <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
-              <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-            </div>
+    <!-- Background -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading row">
+          <div><p class="kicker">05 · Background</p><h2 id="education-title">Education &amp; <em>recognition.</em></h2></div>
+        </div>
+        <div class="background-grid">
+          <div class="card education-card">
+            <span class="eyebrow">Aug 2023 — May 2027 · Expected</span>
+            <h3>Indian Institute of Engineering Science and Technology Shibpur</h3>
+            <p>B.Tech. in Mechanical Engineering</p>
           </div>
-          <div class="clip-tabs" role="group" aria-label="MAM-Hand clips">
-            <a href="media/mam-hand-motions.mp4" data-src="media/mam-hand-motions.mp4" data-poster="media/mam-hand-motions.webp" data-caption="Prescribed joint-motion animations: open/close, individual curls, sequential closing, thumb opposition, and an index–thumb pinch, in palm and three-quarter views." aria-current="true">Finger motions</a>
-            <a href="media/mam-hand-grasp.mp4" data-src="media/mam-hand-grasp.mp4" data-poster="media/mam-hand-grasp.webp" data-caption="Residual PPO closes around a free sphere and lifts it; nothing attaches the object. The side panel shows simulated per-digit taxel force.">PPO grasp &amp; lift</a>
+          <div class="card recognition">
+            <span class="eyebrow">Honors &amp; presentations</span>
+            <ul>
+              <li><span>2025</span><div><strong>GAABESU Research Award</strong></div></li>
+              <li><span>2025</span><div><strong>IEEE GRSS Travel Grant</strong><p>For IGARSS 2025</p></div></li>
+              <li><span>2025</span><div><strong>Ansys TechCon &amp; AIIoT</strong><p>Co-authored and presented work on IT–OT integration and digital twins.</p></div></li>
+            </ul>
           </div>
-          <p class="player-caption" id="mam-caption">Prescribed joint-motion animations: open/close, individual curls, sequential closing, thumb opposition, and an index–thumb pinch, in palm and three-quarter views.</p>
-        </div>
-        <div class="feature-body">
-          <div class="card-top"><span class="eyebrow">Robotics · Tactile manipulation</span><span class="project-number">01</span></div>
-          <h3 id="mam-title">MAM-Hand: tactile five-finger hand <br>with residual reinforcement learning</h3>
-          <p>A SOLIDWORKS-to-MuJoCo pipeline for an articulated anthropomorphic hand, with 105 contact-derived tactile channels and joint-bounded fingertip inverse kinematics using analytic Jacobians.</p>
-          <div class="project-results compact"><div><strong>40/40</strong><span>held lifts over 40 randomized <br>single-sphere evaluation seeds</span></div><div><strong>153-D</strong><span>proprioceptive–tactile observation;<br>7 continuous residual actions</span></div></div>
-          <div class="tags"><span>MuJoCo</span><span>SOLIDWORKS</span><span>Residual PPO</span><span>Tactile sensing</span><span>Inverse kinematics</span></div>
-          <details><summary>Method &amp; evaluation context</summary><div class="detail-content"><p>Sensing spans 15 palm, 45 phalanx, and 45 fingertip normal-force channels. The policy sees joint states, tactile values, previous actions, and episode phase — not object position or mass — and adjusts five digit-closing and two wrist commands around a reference controller.</p><p>The reference and tactile-masked controllers also reached 40/40, so this benchmark does not yet show a tactile advantage. Next: multi-seed ablations on unseen objects with randomized friction, mass, sensor noise, and latency.</p><p class="detail-note">Simulation only; one object shape. Hardware, tactile calibration, and tendon transmission are not yet validated. Native CAD is withheld.</p></div></details>
-          <a class="text-link" href="https://github.com/maneetchatterjee/MAM-Hand">Explore repository <span class="link-mark" aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="feature reverse" id="safevla" aria-labelledby="safevla-title">
-        <div class="player" data-player style="--ratio:16/9">
-          <div class="player-frame">
-            <video controls muted loop playsinline preload="none" poster="media/safevla-prevented.webp" aria-describedby="safevla-caption">
-              <source src="media/safevla-prevented.mp4" type="video/mp4">
-            </video>
-            <div class="player-ui" hidden>
-              <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
-              <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-            </div>
+          <div class="card certifications">
+            <span class="eyebrow">Selected certifications</span>
+            <ul>
+              <li><span>2026</span><strong>Deep Learning Specialization</strong></li>
+              <li><span>2025</span><strong>SOLIDWORKS Professional</strong></li>
+              <li><span>2024</span><strong>MATLAB Deep Learning</strong></li>
+            </ul>
           </div>
-          <div class="clip-tabs" role="group" aria-label="SafeVLA-M clips">
-            <a href="media/safevla-prevented.mp4" data-src="media/safevla-prevented.mp4" data-poster="media/safevla-prevented.webp" data-caption="MuJoCo, side by side: the unshielded policy (red frame) collides with walls and fragile objects; SafeVLA replans a detour under obstacle, fragile-object, human, and sensor-corruption conditions." aria-current="true">Prevented collisions</a>
-            <a href="media/safevla-maniskill.mp4" data-src="media/safevla-maniskill.mp4" data-poster="media/safevla-maniskill.webp" data-caption="ManiSkill 3 pick and stack tasks: no safety layer (left) versus the SafeVLA hard layer (right), with perceived clearance and ground-truth violation flags.">ManiSkill</a>
-            <a href="media/safevla-instructions.mp4" data-src="media/safevla-instructions.mp4" data-poster="media/safevla-instructions.webp" data-caption="Instruction-level safety: unsafe or unreachable commands are refused, and ambiguous ones trigger a clarification request before execution.">Instruction checks</a>
-          </div>
-          <p class="player-caption" id="safevla-caption">MuJoCo, side by side: the unshielded policy (red frame) collides with walls and fragile objects; SafeVLA replans a detour under obstacle, fragile-object, human, and sensor-corruption conditions.</p>
         </div>
-        <div class="feature-body">
-          <div class="card-top"><span class="eyebrow">Robotics · Safe embodied AI</span><span class="project-number">02</span></div>
-          <h3 id="safevla-title">SafeVLA-M: risk-calibrated runtime <br>safety for robot policies</h3>
-          <p>A runtime safety shield for vision-language-action policies: control-barrier-function QP filtering, human speed-and-separation monitoring, detour planning, and a five-model risk ensemble with conformal calibration.</p>
-          <div class="project-results compact"><div><strong>82% → 1.1%</strong><span>unsafe episodes on ManiSkill<br>(MuJoCo: 63% → 1.9%)</span></div><div><strong>51% → 92%</strong><span>task success on ManiSkill<br>(MuJoCo: 36% → 82%)</span></div></div>
-          <div class="tags"><span>MuJoCo</span><span>ManiSkill 3</span><span>Control barrier functions</span><span>Conformal calibration</span></div>
-          <details><summary>Evaluation context</summary><div class="detail-content"><p>2,790 paired simulated episodes with BC/DAgger policies on a simulated Franka Panda. The system refused 60/60 unsafe or infeasible instructions, and the study found that risk calibration degrades under policy-induced distribution shift (AUROC 0.999 → 0.83) — the question ShiftGuard takes up.</p><p class="detail-note">Simulation results only; OpenVLA-7B evaluation in LIBERO is ongoing. No physical-robot or certified safety claims.</p></div></details>
-          <a class="text-link" href="https://github.com/maneetchatterjee/SafeVLA-M">Explore repository <span class="link-mark" aria-hidden="true">↗</span></a>
-        </div>
-      </article>
 
-      <article class="feature" id="shiftguard" aria-labelledby="shiftguard-title">
-        <div class="player" data-player style="--ratio:1280/456">
-          <div class="player-frame">
-            <video controls muted loop playsinline preload="none" poster="media/shiftguard-obstacle.webp" aria-describedby="shiftguard-caption">
-              <source src="media/shiftguard-obstacle.mp4" type="video/mp4">
-            </video>
-            <div class="player-ui" hidden>
-              <button class="player-toggle" type="button" aria-label="Pause video"><span class="icon-pause" aria-hidden="true"></span><span class="icon-play" aria-hidden="true"></span></button>
-              <button class="player-expand" type="button" aria-label="Open video full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-            </div>
-          </div>
-          <div class="clip-tabs" role="group" aria-label="ShiftGuard clips">
-            <a href="media/shiftguard-obstacle.mp4" data-src="media/shiftguard-obstacle.mp4" data-poster="media/shiftguard-obstacle.webp" data-caption="Live execution, obstacle condition: after a protective prefix, geometric recovery routes around the wall and completes the pick-and-place." aria-current="true">Obstacle recovery</a>
-            <a href="media/shiftguard-human.mp4" data-src="media/shiftguard-human.mp4" data-poster="media/shiftguard-human.webp" data-caption="Failure case, kept on purpose: in the human-proxy condition both the learned selector and geometry fail to complete the task.">Failure case</a>
-          </div>
-          <p class="player-caption" id="shiftguard-caption">Live execution, obstacle condition: after a protective prefix, geometric recovery routes around the wall and completes the pick-and-place.</p>
+        <h3 class="subheading">Technical toolkit</h3>
+        <div class="skill-grid">
+          <div class="card skill"><h4>Learning &amp; computation</h4><ul class="chips"><li>Python</li><li>C++</li><li>MATLAB</li><li>Julia</li><li>JavaScript</li><li>SQL</li><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>OpenCV</li><li>Pandas</li></ul></div>
+          <div class="card skill"><h4>Robotics &amp; simulation</h4><ul class="chips"><li>ROS 1/2</li><li>NVIDIA Isaac Sim</li><li>MuJoCo</li><li>ManiSkill</li><li>PyBullet</li><li>Gazebo</li><li>Simulink</li><li>Raspberry Pi</li><li>MQTT</li><li>Docker</li></ul></div>
+          <div class="card skill"><h4>CAD &amp; multiphysics</h4><ul class="chips"><li>SolidWorks</li><li>CATIA</li><li>Fusion 360</li><li>AutoCAD</li><li>Ansys Mechanical</li><li>Abaqus</li><li>Fluent</li><li>STAR-CCM+</li><li>OpenFOAM</li><li>COMSOL</li></ul></div>
+          <div class="card skill"><h4>Aerospace &amp; digital engineering</h4><ul class="chips"><li>SUAVE</li><li>OpenVSP</li><li>VSPAERO</li><li>Digital twins</li><li>IT–OT integration</li><li>InfluxDB</li><li>Grafana</li><li>Power BI</li><li>Git</li><li>LaTeX</li></ul></div>
         </div>
-        <div class="feature-body">
-          <div class="card-top"><span class="eyebrow">Robotics · Runtime assurance</span><span class="project-number">03</span></div>
-          <h3 id="shiftguard-title">ShiftGuard: distribution shift <br>in robot runtime assurance</h3>
-          <p>An evidence-audited follow-up to SafeVLA: history-conditioned conformal risk gating on a shared geometric safety layer, a recovery study with exact simulator branching, and an audit of archived results — negative findings included.</p>
-          <div class="project-results compact"><div><strong>2,790</strong><span>archived executions audited <br>across MuJoCo and ManiSkill</span></div><div><strong>144/192</strong><span>safe recoveries for both learned <br>selector and geometry — no gain</span></div></div>
-          <div class="tags"><span>Conformal prediction</span><span>MuJoCo</span><span>Behavior cloning</span><span>Reproducible audit</span></div>
-          <details><summary>Findings &amp; scope</summary><div class="detail-content"><p>On 192 planned recovery cases from eight held-out layout seeds, the learned selector and geometric replanning each reached 144 safe completions (75%). Even an outcome-aware oracle reached 144, so the available options leave no safe-completion headroom on this test set.</p><p>The audit also corrected earlier claims — for example, the collision model defines 11 spheres — and retains every negative result alongside a 38-test suite.</p><p class="detail-note">One pick-and-place task family with a custom BC policy; cases share prefixes and are not independent trials. Not a pretrained-VLA benchmark or a physical-safety result.</p></div></details>
-          <a class="text-link" href="https://github.com/maneetchatterjee/ShiftGuard">Explore repository <span class="link-mark" aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="feature reverse" id="moonbot" aria-labelledby="moonbot-title">
-        <figure class="player still" style="--ratio:16/9">
-          <div class="player-frame"><img src="media/moonbot-x.webp" width="1280" height="720" loading="lazy" decoding="async" alt="MoonBot-X: a six-wheel rocker-bogie rover carrying a seven-joint robot arm, with a red payload block on the ground"></div>
-          <figcaption class="player-caption">MoonBot-X assembled in MuJoCo: rocker-bogie rover, Franka Panda arm, and the free payload used in the pick–transport–place task.</figcaption>
-        </figure>
-        <div class="feature-body">
-          <div class="card-top"><span class="eyebrow">Robotics · Mobile manipulation</span><span class="project-number">04</span></div>
-          <h3 id="moonbot-title">MoonBot-X: mobile manipulation <br>in MuJoCo</h3>
-          <p>A six-wheel rocker-bogie rover with a 7-DOF Franka Panda arm, integrating PID, operational-space control, CasADi MPC, residual PPO, and OSQP-constrained action filtering.</p>
-          <div class="project-results compact"><div><strong>1.11 mm</strong><span>placement error <br>in the evaluated simulation</span></div><div><strong>0.795 m</strong><span>free-payload transport with<br>100% bilateral gripper contact</span></div></div>
-          <div class="tags"><span>MuJoCo</span><span>CasADi MPC</span><span>Residual PPO</span><span>OSQP</span></div>
-          <details><summary>Design &amp; evaluation</summary><div class="detail-content"><p>The simulation models 23 joints and 18 actuators. A friction-only ground pick–transport–place task drove the articulated rover 0.808 m, without welding or kinematically attaching the payload.</p><p class="detail-note">Simulation-based study; metrics describe the evaluated task.</p></div></details>
-          <a class="text-link" href="https://github.com/maneetchatterjee/MoonBot">Explore repository <span class="link-mark" aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <div class="project-grid">
-        <article class="project-card featured">
-          <div class="card-top"><span class="eyebrow">Generative design · Aerospace</span><span class="project-number">05</span></div>
-          <h3>Physics-gated generative CAD <br>for aircraft inverse design</h3>
-          <p>A Python/SUAVE pipeline spanning 43,702 aircraft architectures and 17 energy networks, coupling probabilistic design grammars and Sobol sampling with mission analysis, conservation-law checks, and automated 3D geometry.</p>
-          <div class="project-results"><div><strong>30</strong><span>measured physical constraints</span></div><div><strong>21/21</strong><span>valid, watertight CAD designs <br>in the evaluated set</span></div></div>
-          <div class="tags"><span>SUAVE</span><span>Python</span><span>Generative CAD</span><span>Physics validation</span></div>
-          <details><summary>Method &amp; validation</summary><div class="detail-content"><p>Combines component-aware design generation with converged mission analysis and watertight STL/OBJ export. The evaluated set includes 11/11 validated turbofan solutions; climb fuel was optimized to 10.2% of maximum takeoff weight.</p><p class="detail-note">Selected project · September 2026. Results describe the evaluated designs.</p></div></details>
-          <a class="text-link" href="https://github.com/maneetchatterjee/suave-design-space">Explore the design-space maps <span class="link-mark" aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="project-card">
-          <div class="card-top"><span class="eyebrow">Multiphysics · Thermal engineering</span><span class="project-number">06</span></div>
-          <h3>Cross-solver CFD validation <br>of curved cooling ducts</h3>
-          <p>Matched conjugate heat-transfer cases in Fluent, COMSOL, and OpenFOAM, identifying the Dean-type vortices that govern thermal non-uniformity.</p>
-          <div class="project-results compact"><div><strong>+18%</strong><span>mean Nusselt number <br>vs. project baseline</span></div><div><strong>6%</strong><span>pressure-drop agreement <br>across solvers</span></div></div>
-          <div class="tags"><span>Fluent</span><span>COMSOL</span><span>OpenFOAM</span><span>k–ω SST</span></div>
-          <details><summary>Model &amp; application</summary><div class="detail-content"><p>Solves steady incompressible Navier–Stokes and energy equations with k–ω SST turbulence modeling. The study supports thermal design for EV batteries, avionics, and aerospace environmental-control systems.</p><p class="detail-note">Selected project · May 2026. Improvements are relative to the project baseline.</p></div></details>
-        </article>
       </div>
     </section>
 
-    <section class="publications-section" id="publications" aria-labelledby="publications-title"><div class="container section">
-      <div class="section-heading"><div><p class="eyebrow">03 / Papers & proceedings</p><h2 id="publications-title">Selected <em>publications.</em></h2></div><a class="text-link" href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en">Google Scholar <span class="link-mark" aria-hidden="true">↗</span></a></div>
-      <div class="pub-filters" role="group" aria-label="Filter publications" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button>
-        <button type="button" data-filter="first" aria-pressed="false">First author <span>4</span></button>
-        <button type="button" data-filter="vision" aria-pressed="false">Vision &amp; remote sensing <span>5</span></button>
-      </div>
-      <div class="publication-list">
-        <article class="publication latest-paper" data-tags="first vision"><div class="pub-year">2027</div><div class="pub-body"><div class="pub-meta"><span class="badge">WACV 2027</span><span>Accepted · Main conference</span><span>First author</span></div><h3>Temporally Ordered Region-Token Mamba with Logit-Space Diffusion for Remote Sensing Change Detection</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Aparup Ghosh, Anuvab Sen, Udayon Sen, Arnav Aditya, Yixin Zhang</p><p class="pub-description">Temporally ordered region tokens, state-space propagation, and logit-space diffusion for change localization in remote-sensing imagery.</p><div class="pub-links"><a href="https://arxiv.org/abs/2609.27149">Paper / arXiv</a><a href="https://github.com/Aparup2139/BMD-CD_Remote_Sensing_Change_Detection">Code</a></div></div></article>
-        <article class="publication latest-paper" data-tags="vision"><div class="pub-year">2027</div><div class="pub-body"><div class="pub-meta"><span class="badge">WACV 2027</span><span>Accepted · Main conference</span></div><h3>INTR++: INterpretable TRansformer with better Accuracy, Interpretability, and Adaptability</h3><p class="authors">D. Paul, A. Chowdhury, <strong>M. Chatterjee</strong>, D. Kitaguchi, T. Berger-Wolf, T. Sakurai, W.-L. Chao</p><p class="pub-description">Research on vision-transformer interpretability, accuracy, and adaptability.</p><div class="pub-links"><a href="https://arxiv.org/abs/2610.37178">Paper / arXiv</a></div></div></article>
-        <article class="publication" data-tags="first vision"><div class="pub-year">2026</div><div class="pub-body"><div class="pub-meta"><span class="badge">CVPR workshop</span><span>MONTI · Non-archival</span><span>First author</span></div><h3>Topology-Constrained Graph-Mamba with Logit Diffusion for Change Detection</h3><p class="authors"><strong>M. Chatterjee</strong>, A. Ghosh, A. Sen, U. Sen</p><div class="pub-links"><a href="https://drive.google.com/file/d/17JkIaBy7NDwSvhO4n0Ao3X1YUClEh4hm/view">Paper</a><a href="https://sites.google.com/view/monti2026/home">Workshop</a></div></div></article>
-        <article class="publication" data-tags="first vision"><div class="pub-year">2025</div><div class="pub-body"><div class="pub-meta"><span class="badge">IEEE IGARSS</span><span>Conference paper</span><span>First author</span></div><h3>EEMAMBA: A Hardware-Aware Energy-Efficient State-Space Model for EuroSAT Classification</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Anuvab Sen, Subhabrata Roy</p><div class="pub-links"><a href="https://doi.org/10.1109/IGARSS55030.2025.11314046">Paper / DOI</a><a href="https://github.com/maneetchatterjee/EEMAMBA">Code</a></div></div></article>
-        <article class="publication" data-tags="vision"><div class="pub-year">2025</div><div class="pub-body"><div class="pub-meta"><span class="badge">IEEE InGARSS</span><span>Conference paper</span></div><h3>Beyond CNNs: EfficientMamba Powered Sequence Learning and Curriculum-Guided Domain Adaptation for Fossil Classification</h3><p class="authors">A. Roy, A. Sen, S. Das, <strong>M. Chatterjee</strong>, J. Paul</p></div></article>
-        <article class="publication" data-tags=""><div class="pub-year">2025</div><div class="pub-body"><div class="pub-meta"><span class="badge">Conference presentation</span><span>6th Ansys TechCon &amp; 2nd AIIoT</span></div><h3>Framework for Digitalization of Brownfield Deployments using IT–OT Integration and Digital Twins</h3><p class="authors">G. Sharma, <strong>M. Chatterjee</strong>, H. Punera, V. S. Rao, A. Mukhopadhyay</p></div></article>
-        <article class="publication" data-tags="first"><div class="pub-year">2024</div><div class="pub-body"><div class="pub-meta"><span class="badge">IEEE CSNT</span><span>Conference paper</span><span>First author</span></div><h3>ExoSpikeNet: A Light Curve Analysis Based Spiking Neural Network for Exoplanet Detection</h3><p class="authors"><strong>Maneet Chatterjee</strong>, Anuvab Sen, Subhabrata Roy</p><div class="pub-links"><a href="https://doi.org/10.1109/CSNT60213.2024.10545663">Paper / DOI</a><a href="https://github.com/maneetchatterjee/Exoplanet-Classification-using-Spiking-Neural-Networks">Code</a></div></div></article>
-      </div>
-    </div></section>
-
-    <section class="container section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / Research & industry</p><h2 id="experience-title">Engineering across <em>disciplines.</em></h2></div></div>
-      <div class="experience-list">
-        <article class="experience"><div class="experience-date">Mar 2026 — Present<span>Tsukuba, Japan</span></div><div class="experience-body"><h3>University of Tsukuba <span>Research Assistant</span></h3><p>Architected MedSAM/SAM 3 and VideoMAE pipelines across <strong>28 laparoscopic procedures, 142 annotated events, and 14,776 frames</strong>, localizing linear and circular stapler insertion, compression, firing, pin penetration, closure, and removal.</p><p>Fused frame features, clip representations, stapler-region motion, and hard negatives; achieved <strong>91.6% balanced accuracy and 89.7% F1</strong> under five-fold case-disjoint cross-validation, with mixed-precision distributed training, calibration, and safety-rubric assessment.</p><div class="tags"><span>Surgical video understanding</span><span>Segmentation</span><span>Model validation</span></div></div></article>
-        <article class="experience"><div class="experience-date">Jun — Jul 2026<span>Pune, India</span></div><div class="experience-body"><h3>Synopsys <span>R&amp;D Intern</span></h3><p>Developed a generative inverse-design framework for conceptual eVTOLs, with a canonical aircraft schema encoding components, configurations, topology, and placement rules.</p><p>Coupled conditional latent diffusion to SUAVE mission analysis, native OpenVSP geometry, and VSPAERO aerodynamics. <strong>91% of generated designs passed geometric and forward-model checks</strong>, with solver convergence, validity, and provenance logged; the workflow was extended to Formula SAE and gem5/McPAT PPA studies.</p><div class="tags"><span>Inverse design</span><span>Latent diffusion</span><span>OpenVSP / VSPAERO</span></div></div></article>
-        <article class="experience"><div class="experience-date">May — Jul 2025<span>Pune, India</span></div><div class="experience-body"><h3>Ansys <span>R&amp;D Intern</span></h3><p>Developed vision-guided robotic manipulation using OpenCV, PyTorch, and ArUco: object detection, camera calibration, coordinate transforms, and robot kinematics.</p><p>Integrated embedded controllers and sensors with MQTT/WebSocket monitoring and secure local data management on Raspberry Pi, and validated behavior in Isaac Sim, Blender, and Unreal Engine.</p><div class="tags"><span>Robotics</span><span>Digital twins</span><span>Embedded systems</span></div></div></article>
-        <article class="experience"><div class="experience-date">Aug — Dec 2024<span>Shibpur, India</span></div><div class="experience-body"><h3>IIEST Shibpur <span>Research Assistant</span></h3><p>Modeled solar-powered hydrogen production from measured irradiance and weather data, optimizing photovoltaic–electrolyzer power matching and system performance.</p><div class="tags"><span>Energy systems</span><span>Physical modeling</span></div></div></article>
+    <!-- Profiles -->
+    <section class="section" id="profiles" aria-labelledby="profiles-title">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <p class="kicker">06 · Public profiles</p>
+            <h2 id="profiles-title">Find my research and <em>public work.</em></h2>
+            <p>Research outputs, repositories, publications, and professional updates.</p>
+          </div>
+          <div class="cta-links">
+            <a href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en"><span>Google Scholar</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/maneetchatterjee"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/maneet-chatterjee-778441190/"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="education-section" id="education" aria-labelledby="education-title"><div class="container section">
-      <div class="section-heading"><div><p class="eyebrow">05 / Background</p><h2 id="education-title">Education & <em>recognition.</em></h2></div></div>
-      <div class="background-grid"><div class="education-card"><span class="eyebrow">Aug 2023 — May 2027 · Expected</span><h3>Indian Institute of Engineering Science and Technology Shibpur</h3><p>B.Tech. in Mechanical Engineering</p></div><div class="recognition"><h3>Honors & presentations</h3><ul><li><span>2025</span><div><strong>GAABESU Research Award</strong></div></li><li><span>2025</span><div><strong>IEEE GRSS Travel Grant</strong><p>For IGARSS</p></div></li><li><span>2025</span><div><strong>Ansys TechCon & AIIoT</strong><p>Co-authored / presented work on IT–OT integration and digital twins at the 6th Ansys TechCon and 2nd AIIoT.</p></div></li></ul></div></div>
-      <div class="skills"><h3>Technical toolkit</h3><div class="skill-grid"><div><h4>Learning & computation</h4><p>Python · C++ · MATLAB · Julia <br>JavaScript · SQL · Pandas <br>PyTorch · TensorFlow · Keras <br>scikit-learn · OpenCV</p></div><div><h4>Robotics & simulation</h4><p>ROS 1/2 · NVIDIA Isaac Sim <br>MuJoCo · ManiSkill · PyBullet <br>Gazebo · Simulink <br>Raspberry Pi · MQTT · Docker</p></div><div><h4>CAD & multiphysics</h4><p>SolidWorks · CATIA · Fusion 360 <br>AutoCAD · Ansys Mechanical <br>Abaqus · Fluent · STAR-CCM+ <br>OpenFOAM · COMSOL</p></div><div><h4>Aerospace & digital engineering</h4><p>SUAVE · OpenVSP · VSPAERO <br>Digital twins · IT–OT integration <br>InfluxDB · Grafana · Power BI <br>Git · LaTeX</p></div></div></div>
-      <div class="certifications"><span class="eyebrow">Selected certifications</span><p>Deep Learning Specialization <span>2026</span> <span class="divider">/</span> SOLIDWORKS Professional <span>2025</span> <span class="divider">/</span> MATLAB Deep Learning <span>2024</span></p></div>
-    </div></section>
-    <section class="container section contact" id="profiles" aria-labelledby="profiles-title"><div><p class="eyebrow">06 / Public profiles</p><h2 id="profiles-title">Find my research and<br><em>public work.</em></h2><p>Research outputs, repositories, publications, and professional updates are available through the public profiles linked here.</p></div><div class="contact-links"><a href="https://scholar.google.com/citations?user=Z3N1lSMAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://github.com/maneetchatterjee">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/maneet-chatterjee-778441190/">LinkedIn <span aria-hidden="true">↗</span></a></div></section>
   </main>
-  <footer class="container site-footer"><span>© 2026 Maneet Chatterjee</span><span>Research portfolio · Updated December 2026</span><a href="#about">Back to top</a></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>© 2026 Maneet Chatterjee</span><span>Research portfolio · Updated December 2026</span><a href="#about">Back to top ↑</a></div>
+  </footer>
 </body>
 </html>
